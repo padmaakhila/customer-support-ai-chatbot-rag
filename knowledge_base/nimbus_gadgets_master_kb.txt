@@ -1,0 +1,377 @@
+================================================================
+NIMBUS GADGETS — CUSTOMER SUPPORT KNOWLEDGE BASE (SYNTHETIC DATA)
+================================================================
+This is a fictional company created for testing/training the support bot.
+Nimbus Gadgets is an online electronics retailer selling wireless earbuds,
+smartwatches, portable speakers, power banks, and webcams, plus a
+subscription program called "Nimbus+".
+
+
+================================================================
+SECTION 1: COMPANY OVERVIEW
+================================================================
+
+Company Name: Nimbus Gadgets Inc.
+Founded: 2018
+Headquarters: Austin, Texas, USA
+Website: www.nimbusgadgets.com
+Products: Wireless earbuds, smartwatches, Bluetooth speakers, power banks,
+webcams, and charging accessories.
+
+Support Channels:
+- Email: support@nimbusgadgets.com
+- Phone: 1-800-555-0199, Mon-Sat, 8 AM - 9 PM CST
+- Live chat: available on website and app, 24/7 (bot-assisted, human handoff available)
+- Twitter/X: @NimbusSupport
+
+Response Time Targets:
+- Live chat: under 2 minutes
+- Email: within 12 hours
+- Phone: average wait under 4 minutes
+
+
+================================================================
+SECTION 2: ACCOUNT & LOGIN
+================================================================
+
+Q: How do I create a Nimbus Gadgets account?
+A: Click "Sign Up" on the website or app, enter your email and a password,
+and verify your email via the link we send. The link expires in 24 hours.
+
+Q: I forgot my password. How do I reset it?
+A: Click "Forgot Password" on the login screen, enter your email, and
+you'll get a reset link within 5 minutes. The link is valid for 30 minutes.
+
+Q: Can I log in with Google or Apple?
+A: Yes, both Google Sign-In and Sign in with Apple are supported on the
+login screen.
+
+Q: How do I change the email on my account?
+A: Go to Account > Profile > Email, enter the new address, and confirm it
+via the verification email sent to the new address.
+
+Q: How do I enable two-factor authentication?
+A: Go to Account > Security > Two-Factor Authentication, choose SMS or an
+authenticator app, and follow the setup steps. We recommend enabling this.
+
+Q: How do I delete my Nimbus Gadgets account?
+A: Go to Account > Settings > Delete Account. This permanently removes your
+order history, saved addresses, and Nimbus+ membership after 30 days.
+
+Q: Someone else is using my account. What do I do?
+A: Change your password immediately from Account > Security, enable
+two-factor authentication, and email security@nimbusgadgets.com so we can
+review recent account activity.
+
+
+================================================================
+SECTION 3: ORDERS & SHIPPING
+================================================================
+
+Q: How long does standard shipping take?
+A: Standard shipping takes 4-6 business days within the US. Express
+shipping (additional $9.99) takes 1-2 business days.
+
+Q: Do you ship internationally?
+A: Yes, to Canada, the UK, and the EU. International orders take 8-15
+business days and customers are responsible for customs/import duties.
+
+Q: How do I track my order?
+A: You'll receive a tracking link by email once your order ships. You can
+also check Account > Order History > [Order Number] > Track Package.
+
+Q: My tracking says "delivered" but I never received my package.
+A: First check with neighbors and around your property, as carriers
+sometimes mark packages delivered a bit early. If it's not found within 24
+hours, contact support@nimbusgadgets.com with your order number — we'll
+file a claim with the carrier and send a replacement or refund.
+
+Q: Can I change my shipping address after placing an order?
+A: Only if the order hasn't shipped yet. Go to Order History > [Order] >
+Edit Shipping Address. Once an order ships, the address can't be changed.
+
+Q: Can I cancel my order?
+A: Orders can be cancelled for free within 1 hour of placing them, from
+Order History > Cancel Order. After that, the order may have already
+entered fulfillment and can't be cancelled, but can still be returned once
+delivered.
+
+Q: Do you offer free shipping?
+A: Yes, free standard shipping on all US orders over $35. Nimbus+ members
+get free standard shipping on every order regardless of amount.
+
+Q: What if an item arrives damaged?
+A: We're sorry! Email support@nimbusgadgets.com with your order number and
+a photo of the damage within 7 days of delivery. We'll send a free
+replacement — no return shipping needed.
+
+
+================================================================
+SECTION 4: RETURNS, REFUNDS & EXCHANGES
+================================================================
+
+Q: What is your return policy?
+A: Unopened or lightly used items can be returned within 30 days of
+delivery for a full refund. Items must include original packaging and
+accessories.
+
+Q: How do I start a return?
+A: Go to Order History > [Order] > Start a Return, print the prepaid
+return label, and drop the package at any FedEx location.
+
+Q: When will I get my refund?
+A: Refunds are processed within 3-5 business days after we receive the
+returned item, and typically appear on your statement within another 3-5
+business days.
+
+Q: Can I exchange an item for a different color or model?
+A: Yes — select "Exchange" instead of "Return" during the return process.
+If there's a price difference, you'll be charged or refunded automatically.
+
+Q: I opened the box but changed my mind. Can I still return it?
+A: Yes, as long as it's within 30 days and the item is in resalable
+condition with all original accessories and packaging included.
+
+Q: Are there items that can't be returned?
+A: Gift cards, final-sale clearance items, and personalized/engraved
+products cannot be returned unless defective.
+
+Q: My earbuds stopped working after 2 months — can I return them?
+A: Since this is outside the 30-day return window, it falls under
+warranty instead. See Section 6 (Warranty & Repairs) for how to file a
+warranty claim.
+
+
+================================================================
+SECTION 5: BILLING & NIMBUS+ SUBSCRIPTION
+================================================================
+
+Q: What is Nimbus+?
+A: Nimbus+ is our $6.99/month (or $59/year) membership program offering
+free shipping on all orders, early access to new product drops, an
+extended 60-day return window, and 10% off accessories.
+
+Q: How do I cancel Nimbus+?
+A: Go to Account > Nimbus+ > Manage Membership > Cancel. You'll keep
+benefits until the end of the current billing period, and won't be
+charged again after that.
+
+Q: I was charged for Nimbus+ but didn't mean to subscribe.
+A: If it's within 14 days of the charge, email billing@nimbusgadgets.com
+with your order/account email and we'll issue a full refund and cancel
+the membership immediately.
+
+Q: How do I update my payment method?
+A: Go to Account > Billing > Payment Methods > Edit. We accept Visa,
+Mastercard, Amex, and PayPal.
+
+Q: Why do I see two charges for the same order?
+A: This is usually a temporary authorization hold from your bank that
+clears within 3-5 business days and isn't a real second charge. If both
+charges are still there after 5 days, contact billing@nimbusgadgets.com.
+
+Q: Where can I find my invoices/receipts?
+A: All receipts are emailed automatically after purchase and are also
+available under Account > Order History > [Order] > View Receipt.
+
+Q: Does Nimbus+ auto-renew?
+A: Yes, both monthly and annual plans auto-renew unless cancelled before
+the renewal date. You'll get a reminder email 3 days before annual renewal.
+
+
+================================================================
+SECTION 6: WARRANTY & REPAIRS
+================================================================
+
+Q: What is your warranty policy?
+A: All Nimbus Gadgets products come with a 1-year limited warranty
+covering manufacturing defects. This does not cover accidental damage,
+water damage (unless the product is rated water-resistant and used within
+spec), or normal wear and tear.
+
+Q: How do I file a warranty claim?
+A: Go to Account > My Products > [Product] > File Warranty Claim, describe
+the issue, and attach photos/videos if possible. Our team responds within
+2 business days with next steps.
+
+Q: My earbuds' battery life has gotten much shorter. Is this covered?
+A: Battery degradation below 80% of original capacity within the 1-year
+warranty period is covered. We'll replace the unit or battery at no cost.
+
+Q: My smartwatch screen cracked after I dropped it. Is this covered?
+A: Accidental physical damage isn't covered under standard warranty. If
+you purchased NimbusCare+ protection at checkout, drops and cracks are
+covered with a $25 deductible.
+
+Q: How long do repairs take?
+A: Once we receive the product, repairs or replacements typically ship
+within 5-7 business days. We'll email you a prepaid shipping label to
+send in the defective unit.
+
+Q: Do I need the original box to make a warranty claim?
+A: No, but you do need your order number or the product's serial number,
+found on the bottom of the device or in Account > My Products.
+
+
+================================================================
+SECTION 7: PRODUCT TROUBLESHOOTING — EARBUDS (Nimbus Pods)
+================================================================
+
+Q: My Nimbus Pods won't pair with my phone.
+A: 1) Make sure the pods are charged. 2) Open the case and hold the button
+on the back for 5 seconds until the LED flashes white. 3) On your phone,
+go to Bluetooth settings, forget any old "Nimbus Pods" entry, then search
+again and reconnect.
+
+Q: Only one earbud is working.
+A: Place both pods in the case, close the lid for 10 seconds, then reopen
+and take them out. This resyncs them. If only one still works, try a
+factory reset by holding both pods' buttons for 10 seconds until the LED
+blinks red-white-red.
+
+Q: The earbuds keep disconnecting.
+A: This is usually interference or an outdated firmware. Open the Nimbus
+app > Devices > Nimbus Pods > Update Firmware. Also try moving away from
+other Bluetooth devices and Wi-Fi routers.
+
+Q: How do I check the battery level?
+A: Open the Nimbus app with the pods connected — battery percentage for
+both earbuds and the case is shown on the home screen.
+
+Q: Are Nimbus Pods waterproof?
+A: They are IPX4 rated, meaning resistant to sweat and light rain, but not
+safe for swimming or full submersion.
+
+
+================================================================
+SECTION 8: PRODUCT TROUBLESHOOTING — SMARTWATCH (Nimbus Fit)
+================================================================
+
+Q: My Nimbus Fit won't turn on.
+A: Connect it to the magnetic charger for at least 30 minutes, then hold
+the side button for 10 seconds to force a restart.
+
+Q: The heart rate sensor seems inaccurate.
+A: Make sure the watch is snug (not loose) on your wrist, about a
+finger's width above the wrist bone, and clean the sensor on the back with
+a soft, dry cloth.
+
+Q: How do I update the watch's software?
+A: Open the Nimbus app > Devices > Nimbus Fit > Software Update. Keep the
+watch within Bluetooth range and above 20% battery during the update.
+
+Q: My watch isn't syncing steps/data to the app.
+A: Open the Nimbus app, go to Devices > Nimbus Fit > Sync Now. If that
+doesn't work, toggle Bluetooth off and on, then reopen the app.
+
+Q: How do I reset my Nimbus Fit to factory settings?
+A: Go to the watch's Settings > System > Reset > Erase All Data. Note this
+removes all stored data and unpairs it from your phone.
+
+
+================================================================
+SECTION 9: PRODUCT TROUBLESHOOTING — SPEAKERS & POWER BANKS
+================================================================
+
+Q: My Nimbus Boom speaker won't connect via Bluetooth.
+A: Hold the power and Bluetooth buttons together for 5 seconds to reset
+pairing mode (LED will flash blue). Forget the device on your phone first,
+then reconnect.
+
+Q: The speaker sound cuts in and out.
+A: Keep the speaker within 30 feet of your device with no walls in
+between, and make sure it isn't also connected to another device
+simultaneously — some models only support one active connection.
+
+Q: My power bank isn't charging my phone.
+A: Check that the power bank itself is charged (press the button to see
+the LED indicator). Try a different cable, as damaged cables are a common
+cause. If it still doesn't charge, the power bank may need a warranty
+replacement.
+
+Q: How do I know how much charge is left in my power bank?
+A: Press the small button on the side — LED lights indicate charge level
+in 25% increments (1 light = ~25%, 4 lights = full).
+
+
+================================================================
+SECTION 10: LOYALTY & REWARDS
+================================================================
+
+Q: Do you have a rewards program?
+A: Yes, NimbusRewards. You earn 1 point per $1 spent, and points can be
+redeemed for discounts starting at 500 points ($5 off).
+
+Q: How do I check my rewards points balance?
+A: Log in and go to Account > NimbusRewards to see your balance and
+redemption options.
+
+Q: Do rewards points expire?
+A: Points expire after 12 months of account inactivity (no purchases or
+logins).
+
+Q: Can I combine rewards points with Nimbus+ discounts?
+A: Yes, rewards points can be stacked with your Nimbus+ 10% accessory
+discount at checkout.
+
+
+================================================================
+SECTION 11: CONTACT & ESCALATION
+================================================================
+
+Q: How do I talk to a human agent?
+A: If this assistant can't resolve your issue, type "talk to a human" or
+email support@nimbusgadgets.com. Average response time is under 12 hours.
+
+Q: My issue hasn't been resolved after contacting support. What now?
+A: Reply to your existing support ticket with "ESCALATE" and it will be
+routed to a senior support specialist within 4 business hours.
+
+Q: How do I give feedback about a product or the app?
+A: Email feedback@nimbusgadgets.com or use the in-app "Send Feedback"
+option under Account > Help > Feedback.
+
+Q: Do you have a status page for outages?
+A: Yes: status.nimbusgadgets.com shows real-time app and website status.
+
+
+================================================================
+SECTION 12: SAMPLE RESOLVED SUPPORT CONVERSATIONS
+================================================================
+(These illustrate tone and multi-turn context — useful for testing how
+the bot handles follow-up questions within one session.)
+
+--- Conversation 1 ---
+Customer: My earbuds only charge one side, the other stays dead.
+Agent: Sorry about that! Can you try placing both pods in the case,
+closing it for 10 seconds, then reopening? This resyncs the charging
+contacts.
+Customer: I did that, still just one side.
+Agent: In that case it looks like a hardware issue on the non-charging
+pod. Since you're within the 1-year warranty, I can send a free
+replacement for that pod. Can you confirm your order number?
+
+--- Conversation 2 ---
+Customer: I want to cancel my Nimbus+ membership.
+Agent: No problem — I've cancelled the auto-renewal. You'll keep Nimbus+
+benefits until your current period ends on [date], and you won't be
+charged again after that.
+Customer: Will I get a refund for this month?
+Agent: Since you'll continue to have access until the end of the billing
+period, this cancellation doesn't include a refund for the current cycle,
+per our billing policy. Let me know if you'd like me to go over what
+happens after Nimbus+ ends.
+
+--- Conversation 3 ---
+Customer: My order says delivered but I don't have it.
+Agent: I'm sorry to hear that. Could you double check around your
+doorstep, mailroom, or with neighbors? Carriers sometimes scan a package
+as delivered slightly before it actually arrives.
+Customer: Checked everywhere, nothing.
+Agent: Understood — I've filed a claim with the carrier and I'm sending
+out a free replacement today. You'll get a new tracking number within 24
+hours.
+
+================================================================
+END OF DOCUMENT
+================================================================

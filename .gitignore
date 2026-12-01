@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.pyc
+chat_history.db
+vector_store.pkl
+uploaded_media/
+echo .streamlit/secrets.toml>>.gitignore
+echo .env>>.gitignore
+echo chat_history.db>>.gitignore
+echo vector_store.pkl>>.gitignore
+echo uploaded_media/>>.gitignore

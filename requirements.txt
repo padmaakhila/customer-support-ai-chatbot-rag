@@ -1,0 +1,6 @@
+streamlit>=1.45
+langchain-ollama
+langchain-core
+numpy
+pypdf
+pillow

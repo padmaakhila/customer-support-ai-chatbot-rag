@@ -1,0 +1,23 @@
+Q: What are your business hours?
+A: Our support team is available Monday to Friday, 9 AM to 6 PM IST. For urgent issues outside these hours, email urgent@example.com.
+
+Q: How do I reset my password?
+A: Go to Settings > Account > Security and click "Reset Password". You will receive a reset link at your registered email within 5 minutes.
+
+Q: What is your refund policy?
+A: We offer a full refund within 30 days of purchase, no questions asked. After 30 days, refunds are considered on a case-by-case basis. Contact billing@example.com with your order ID.
+
+Q: How can I upgrade or downgrade my subscription plan?
+A: Log in, go to Billing > Manage Plan, and select the new plan. Upgrades apply immediately; downgrades take effect at the start of the next billing cycle.
+
+Q: Do you offer a free trial?
+A: Yes, all new accounts get a 14-day free trial with full access to Pro features. No credit card is required to start the trial.
+
+Q: How do I contact a human agent?
+A: If this assistant can't resolve your issue, email support@example.com or use the "Talk to a human" link in the app's Help menu. Average response time is under 4 hours.
+
+Q: Is my data secure?
+A: Yes. All data is encrypted in transit (TLS 1.2+) and at rest (AES-256). We are SOC 2 Type II compliant and never sell customer data.
+
+Q: How do I cancel my account?
+A: Go to Settings > Account > Danger Zone and click "Delete Account". This is permanent and removes all your data within 30 days, in line with our data retention policy.
